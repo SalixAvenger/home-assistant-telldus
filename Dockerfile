@@ -1,4 +1,4 @@
-FROM homeassistant/home-assistant:2024.4.0
+FROM --platform=linux/amd64 homeassistant/home-assistant:2024.4.0
 LABEL maintainer="99nvbjed <yourmom@saysyes.com>"
 
 # Install some dependencies and utils
