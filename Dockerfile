@@ -1,4 +1,4 @@
-FROM homeassistant/home-assistant:2022.10
+FROM homeassistant/home-assistant:2024.4.0
 LABEL maintainer="99nvbjed <yourmom@saysyes.com>"
 
 # Install some dependencies and utils
