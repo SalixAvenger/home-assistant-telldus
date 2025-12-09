@@ -15,3 +15,8 @@ ENTRYPOINT ["/usr/bin/supervisord","-c","/etc/supervisor/conf.d/supervisord.conf
 
 # Specify health check for Docker
 HEALTHCHECK CMD curl --fail http://localhost:8123 || exit 1
+
+RUN apk add --no-cache shadow && \
+    useradd -U -u 1000 appuser && \
+    chown -R 1000:1000 /config
+USER 1000
